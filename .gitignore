@@ -24,3 +24,5 @@ dist-ssr
 *.sw?
 
 .env.local
+
+src/App.backup.tsx
