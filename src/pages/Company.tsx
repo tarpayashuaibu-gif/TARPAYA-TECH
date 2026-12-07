@@ -1,4 +1,5 @@
-﻿export default function Company() {
+import { Link } from "react-router-dom";
+export default function Company() {
   const sections = [
     {
       number: "01",
@@ -78,14 +79,14 @@
             tomorrow — and in making them meaningful for people today.
           </p>
           <div style={{ display: "flex", flexWrap: "wrap", gap: "13px", marginTop: "32px" }}>
-            <a href="/projects" style={{
+            <Link to="/projects" style={{
               background: "#168bd0", color: "white", padding: "14px 23px",
               borderRadius: "8px", textDecoration: "none", fontWeight: 700
-            }}>Explore our projects</a>
-            <a href="/contact" style={{
+            }}>Explore our projects</Link>
+            <Link to="/contact" style={{
               border: "1px solid #52677b", color: "#eaf1f8", padding: "14px 23px",
               borderRadius: "8px", textDecoration: "none", fontWeight: 700
-            }}>Contact TARPAYA TECH</a>
+            }}>Contact TARPAYA TECH</Link>
           </div>
         </div>
       </section>
@@ -234,11 +235,11 @@
             engineering, when young minds get the opportunity to build, and when
             innovation is driven by real human needs.
           </p>
-          <a href="/about" style={{
+          <Link to="/about" style={{
             display: "inline-block", background: "#168bd0", color: "white",
             padding: "14px 24px", borderRadius: "8px",
             textDecoration: "none", fontWeight: 700
-          }}>Meet our founder</a>
+          }}>Meet our founder</Link>
         </section>
       </div>
     </main>

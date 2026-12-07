@@ -13,3 +13,22 @@
 .inventory-item h3{margin:0 0 6px;font-size:16px}
 .inventory-item p{margin:0;color:#aeb9c8;font-size:13px}
 .danger{background:#54232b;color:#fff;border:1px solid #813c48;padding:12px 16px;border-radius:5px;cursor:pointer}
+/* TARPAYA TECH active navigation */
+header nav a {
+  padding: 9px 12px;
+  border-radius: 6px;
+  transition: color .2s ease, background .2s ease;
+}
+header nav a.active {
+  color: #ffffff;
+  background: #1265bd;
+  box-shadow: 0 0 14px #168bff35;
+}
+header nav a:hover {
+  color: #55baff;
+}
+.owner-link {
+  color: #55baff;
+  font-size: 12px;
+  font-weight: 700;
+}

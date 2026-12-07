@@ -1,3 +1,4 @@
+import { Link } from "react-router-dom";
 function Home() {
     return (
       <main>
@@ -8,8 +9,8 @@ function Home() {
           designed to address real challenges in Africa.
         </p>
   
-        <button>Explore Our Projects</button>
-        <button>Visit Our Store</button>
+        <Link className="primary" to="/projects">Explore Our Projects ↗</Link>
+        <Link className="secondary" to="/store">Visit Our Store ↗</Link>
       </main>
     );
   }

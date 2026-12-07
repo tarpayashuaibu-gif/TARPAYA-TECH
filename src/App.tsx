@@ -1,7 +1,7 @@
-﻿import ContentAdmin from "./pages/ContentAdmin";
+import ContentAdmin from "./pages/ContentAdmin";
 import ReviewsAdmin from "./pages/ReviewsAdmin";
 import * as React from "react";
-import { BrowserRouter, Routes, Route, Link } from "react-router-dom";
+import { BrowserRouter, Routes, Route, Link, NavLink } from "react-router-dom";
 import { supabase } from "./lib/supabase";
 import "./index.css";
 import Admin from "./pages/Admin";
@@ -11,10 +11,13 @@ function Header() {
   return <header>
     <Link className="logo" to="/">TARPAYA<span>TECH.</span></Link>
     <nav>
-      <Link to="/">Home</Link><Link to="/about">Founder</Link>
-      <Link to="/engineering">Engineering</Link><Link to="/projects">Projects</Link>
-      <Link to="/company">Company</Link><Link to="/store">Store</Link>
-      <Link to="/contact">Contact</Link>
+      <NavLink to="/" end className={({ isActive }) => isActive ? "active" : ""}>Home</NavLink>
+      <NavLink to="/about" className={({ isActive }) => isActive ? "active" : ""}>Founder</NavLink>
+      <NavLink to="/engineering" className={({ isActive }) => isActive ? "active" : ""}>Engineering</NavLink>
+      <NavLink to="/projects" className={({ isActive }) => isActive ? "active" : ""}>Projects</NavLink>
+      <NavLink to="/company" className={({ isActive }) => isActive ? "active" : ""}>Company</NavLink>
+      <NavLink to="/store" className={({ isActive }) => isActive ? "active" : ""}>Store</NavLink>
+      <NavLink to="/contact" className={({ isActive }) => isActive ? "active" : ""}>Contact</NavLink>
     </nav>
   </header>;
 }
@@ -460,7 +463,7 @@ function Projects() {
         <p className="eyebrow">THE TARPAYA APPROACH</p>
         <h2>From imagination to engineering.</h2>
         <p>Every meaningful innovation begins with a question, an idea and the determination to build something useful.</p>
-        <a className="primary" href="/contact">Discuss an Engineering Idea ↗</a>
+        <Link className="primary" to="/contact">Discuss an Engineering Idea ↗</Link>
       </section>
     </Page>
   );
@@ -476,7 +479,7 @@ function Projects() {
     <Route path="/admin" element={<Admin />} />
             <Route path="/admin/reviews" element={<ReviewsAdmin />} />
                   <Route path="/admin/content" element={<ContentAdmin />} />
-        </Routes><footer><Link className="logo" to="/">TARPAYA<span>TECH.</span></Link><p>Engineering the future, one idea at a time.</p><small>© 2026 TARPAYA TECH. All rights reserved.</small></footer></BrowserRouter>;
+        </Routes><footer><Link className="logo" to="/">TARPAYA<span>TECH.</span></Link><p>Engineering the future, one idea at a time.</p><small>© 2026 TARPAYA TECH. All rights reserved.</small><p><Link className="owner-link" to="/admin">Owner Login ↗</Link></p></footer></BrowserRouter>;
 }
 export default App;
 

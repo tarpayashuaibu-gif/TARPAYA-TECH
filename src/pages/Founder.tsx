@@ -1,4 +1,5 @@
-﻿export default function Founder() {
+import { Link } from "react-router-dom";
+export default function Founder() {
   return (
     <main className="inner">
       <p className="eyebrow">TARPAYA TECH / THE FOUNDER</p>
@@ -90,12 +91,12 @@
             shaping tomorrow through technology.
           </p>
           <div className="actions">
-            <a className="primary" href="/projects">
+            <Link className="primary" to="/projects">
               Explore My Projects ↗
-            </a>
-            <a className="secondary" href="/contact">
+            </Link>
+            <Link className="secondary" to="/contact">
               Connect with TARPAYA TECH
-            </a>
+            </Link>
           </div>
         </div>
       </section>
