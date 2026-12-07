@@ -1,4 +1,4 @@
-﻿import { useEffect, useState } from "react";
+import { useEffect, useState } from "react";
 import { Link } from "react-router-dom";
 import { supabase } from "../lib/supabase";
 type Review = {
@@ -78,7 +78,7 @@ export default function ReviewsAdmin() {
   return (
     <main style={{ background: "#080d13", color: "#edf4fa", minHeight: "100vh", padding: "35px 6%" }}>
       <div style={{ maxWidth: "1000px", margin: "auto" }}>
-        <Link to="/admin" style={{ color: "#55baff", textDecoration: "none" }}>← Back to Admin</Link>
+        <Link to="/tarpaya-control-8f3c9b2d" style={{ color: "#55baff", textDecoration: "none" }}>← Back to Admin</Link>
         <h1 style={{ fontSize: "34px", marginBottom: "8px" }}>Customer Reviews</h1>
         <p style={{ color: "#aebdcb" }}>Review customer feedback before it appears publicly.</p>
         {message && <p style={{ color: "#75caff" }}>{message}</p>}
@@ -88,7 +88,7 @@ export default function ReviewsAdmin() {
           <section style={panel}>
             <h2>Admin access required</h2>
             <p style={{ color: "#aebdcb" }}>Please sign in with your TARPAYA TECH administrator account.</p>
-            <Link to="/admin" style={{ color: "#55baff" }}>Go to Admin Login</Link>
+            <Link to="/tarpaya-control-8f3c9b2d" style={{ color: "#55baff" }}>Go to Admin Login</Link>
           </section>
         ) : reviews.length === 0 ? (
           <section style={panel}>

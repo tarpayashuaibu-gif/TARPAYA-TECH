@@ -1,4 +1,4 @@
-﻿import { useEffect, useState } from "react";
+import { useEffect, useState } from "react";
 import { supabase } from "../lib/supabase";
 type Product = {
   id: string;
@@ -240,8 +240,8 @@ export default function Admin() {
       <section className="admin-panel">
         <h2>Website Management</h2>
         <div className="admin-actions">
-          <a className="button" href="/admin/content">Manage Projects & Company Info</a>
-          <a className="button" href="/admin/reviews">Manage Customer Reviews</a>
+          <a className="button" href="/tarpaya-control-8f3c9b2d/content">Manage Projects & Company Info</a>
+          <a className="button" href="/tarpaya-control-8f3c9b2d/reviews">Manage Customer Reviews</a>
         </div>
       </section>
       <section className="admin-panel">
@@ -285,8 +285,8 @@ export default function Admin() {
       <section className="admin-panel">
         <h2>Website Management</h2>
         <div className="admin-actions">
-          <a className="button" href="/admin/content">Manage Projects & Company Info</a>
-          <a className="button" href="/admin/reviews">Manage Customer Reviews</a>
+          <a className="button" href="/tarpaya-control-8f3c9b2d/content">Manage Projects & Company Info</a>
+          <a className="button" href="/tarpaya-control-8f3c9b2d/reviews">Manage Customer Reviews</a>
         </div>
       </section>
       <section className="admin-panel">

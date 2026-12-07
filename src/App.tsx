@@ -476,10 +476,10 @@ function Projects() {
     <Route path="/company" element={<Company />} />
     <Route path="/store" element={<Store />} />
     <Route path="/contact" element={<Page title="Let's Connect" subtitle="Have a project, question or component enquiry? Reach out to TARPAYA TECH."><a className="primary" href="https://wa.me/2349025213795">Contact us on WhatsApp ↗</a></Page>} />
-    <Route path="/admin" element={<Admin />} />
-            <Route path="/admin/reviews" element={<ReviewsAdmin />} />
-                  <Route path="/admin/content" element={<ContentAdmin />} />
-        </Routes><footer><Link className="logo" to="/">TARPAYA<span>TECH.</span></Link><p>Engineering the future, one idea at a time.</p><small>© 2026 TARPAYA TECH. All rights reserved.</small><p><Link className="owner-link" to="/admin">Owner Login ↗</Link></p></footer></BrowserRouter>;
+    <Route path="/tarpaya-control-8f3c9b2d" element={<Admin />} />
+            <Route path="/tarpaya-control-8f3c9b2d/reviews" element={<ReviewsAdmin />} />
+                  <Route path="/tarpaya-control-8f3c9b2d/content" element={<ContentAdmin />} />
+        </Routes><footer><Link className="logo" to="/">TARPAYA<span>TECH.</span></Link><p>Engineering the future, one idea at a time.</p><small>© 2026 TARPAYA TECH. All rights reserved.</small></footer></BrowserRouter>;
 }
 export default App;
 
